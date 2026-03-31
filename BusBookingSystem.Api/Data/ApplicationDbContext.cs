@@ -9,7 +9,7 @@ namespace BusBookingSystem.Api.Data
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options)
         {
         }
-
+        //test revert
         public DbSet<City> Cities { get; set; }
         public DbSet<BusOperator> BusOperators { get; set; }
         public DbSet<Bus> Buses { get; set; }
